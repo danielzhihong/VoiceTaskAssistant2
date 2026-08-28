@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="语音智能助手"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnStartVoice"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="语音创建待办"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnTaskList"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="查看任务列表"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="开启快捷键（音量键）"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnAlarmPermission"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="授予精确闹钟权限"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="允许锁屏弹窗"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="使用说明：
+1. 同时按音量上+下键激活语音
+2. 说出任务和时间，如：
+「下午3点提醒我买牛奶」
+「半小时后提醒开会」
+
+特性：
+• 完全离线，不依赖网络
+• 调用系统语音输入法识别
+• 蓝牙/WiFi直连多端同步
+• 锁屏震动+铃声提醒"
+            android:textSize="14sp"
+            android:lineSpacingMultiplier="1.3"
+            android:padding="8dp"/>
+    </LinearLayout>
+</ScrollView>

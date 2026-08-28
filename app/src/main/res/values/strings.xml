@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">语音智能助手</string>
+    <string name="task_list_title">待办任务</string>
+    <string name="accessibility_service_description">同时按下音量上键和下键快速启动语音助手。无需联网，调用系统语音输入法。</string>
+</resources>
